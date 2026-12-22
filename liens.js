@@ -54,7 +54,7 @@ const ESPACES = [
       {
         titre: "Rugby",
         liens: [
-          { nom: "Oval-e", url: "https://ovale2.ffr.fr/Identity/Login?ReturnUrl=%2FAccueil", icone: "fa-solid fa-football", couleur: "#1b3f8f", note: "Ovale2, FFR" },
+          { nom: "Ovale2", url: "https://ovale2.ffr.fr/Identity/Login?ReturnUrl=%2FAccueil", icone: "fa-solid fa-football", couleur: "#1b3f8f", note: "FFR" },
           { nom: "Compétitions FFR", url: "https://competitions.ffr.fr/", icone: "fa-solid fa-trophy", couleur: "#1b3f8f" },
           { nom: "Boutique Stade Toulousain", url: "https://boutique.stadetoulousain.fr/", icone: "fa-solid fa-bag-shopping", couleur: "#c2162e" },
           { nom: "ACDC Rugby", url: "https://acdcrugby.blogspot.com/?m=1", icone: "fa-solid fa-football", couleur: "#3a4654" },
