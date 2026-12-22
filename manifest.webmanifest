@@ -1,0 +1,10 @@
+{
+  "name": "Accueil de Rémi",
+  "short_name": "Accueil",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1c2b",
+  "theme_color": "#101f33",
+  "icons": [{ "src": "images/icone-180.png", "sizes": "180x180", "type": "image/png" }]
+}
