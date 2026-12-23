@@ -22,6 +22,9 @@ for (const espace of ESPACES)
     }
 
 let favoris = lire("favoris");
+// Adresse de l'ENT changée : garde le favori déjà enregistré.
+if (Array.isArray(favoris))
+  favoris = favoris.map((u) => (u.startsWith("https://sts.viacesi.fr/") ? "https://ent.cesi.fr/identification/wayf" : u));
 if (!Array.isArray(favoris))
   favoris = FAVORIS_DE_DEPART.map((nom) => TOUS.find((l) => l.nom === nom)?.url).filter(Boolean);
 

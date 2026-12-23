@@ -166,7 +166,7 @@ const ESPACES = [
       {
         titre: "Important",
         liens: [
-          { nom: "ENT", url: "https://sts.viacesi.fr/adfs/ls/?UserName=remi.rodriguez@viacesi.fr", icone: "fa-solid fa-user-graduate" },
+          { nom: "ENT", url: "https://ent.cesi.fr/identification/wayf", icone: "fa-solid fa-user-graduate" },
           { nom: "Theia", url: "https://elffe.theia.fr/login", icone: "fa-solid fa-eye" },
           { nom: "Drive Lucas", url: "https://drive.google.com/drive/u/0/folders/1DQCd4jetTnQt3hhc6SZ81GnvBAB_wAhq", icone: "fa-brands fa-google-drive", couleur: "#14804a" },
         ],
