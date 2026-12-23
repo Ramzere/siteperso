@@ -82,6 +82,7 @@ const ESPACES = [
       {
         titre: "IA",
         liens: [
+          { nom: "Claude", url: "https://claude.ai/", icone: "fa-brands fa-claude", couleur: "#b5532f" },
           { nom: "ChatGPT", url: "https://chatgpt.com/", icone: "fa-brands fa-openai", couleur: "#0f7a63" },
           { nom: "Gemini", url: "https://gemini.google.com/app", icone: "fa-brands fa-google", couleur: "#3a66d6" },
           { nom: "Grok", url: "https://grok.com/", icone: "fa-brands fa-x-twitter", couleur: "#1d2733" },
@@ -188,6 +189,7 @@ const ESPACES = [
       {
         titre: "IA",
         liens: [
+          { nom: "Claude", url: "https://claude.ai/", icone: "fa-brands fa-claude", couleur: "#b5532f" },
           { nom: "ChatGPT", url: "https://chatgpt.com/", icone: "fa-brands fa-openai", couleur: "#0f7a63" },
           { nom: "Gemini", url: "https://gemini.google.com/app", icone: "fa-brands fa-google", couleur: "#3a66d6" },
           { nom: "Grok", url: "https://grok.com/", icone: "fa-brands fa-x-twitter", couleur: "#1d2733" },
